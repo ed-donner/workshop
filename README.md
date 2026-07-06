@@ -1,6 +1,8 @@
 # Agentic AI Workshop - Setup instructions
 
-Welcome! Please complete this setup before the workshop so we can dive straight in.
+Please complete these Setup instructions, and run the Test notebooks (linked at the bottom) to confirm everything is ready for the workshop.
+
+_If you're looking at this in VS Code, please right click on the file name README.md in the File Explorer on the left and select 'Open Preview' to see it with formatting!_
 
 Each step starts with the short version. If you'd like more detail, expand the **Step by step** section underneath it.
 
@@ -241,13 +243,11 @@ Replace the `sk-ant-...` or `AIz...` part with your actual key.
 
 Press **Ctrl+S** (Windows) or **Cmd+S** (Mac). The dot on the file's tab turns into an x when it's saved.
 
----
 
-## You're all set
+## And now - time to run some tests...
 
-Setup is complete. To continue, click the notebook for your workshop in the Explorer sidebar:
+If you're part of the group that will be using Google ADK (and your team uses ADK today):
+- Please double click on `adk.ipynb` in the File Explorer on the left and follow the instructions
 
-- **Claude workshop:** open `claude.ipynb`
-- **ADK workshop:** open `adk.ipynb`
-
-See you at the workshop.
+If you're part of the group that will be using Claude:
+- Please double click on `claude.ipynb` in the File Explorer on the left and follow the instructions
