@@ -34,3 +34,6 @@ Desktop.ini
 # Editor
 .vscode/
 .idea/
+
+
+**/.adk/
