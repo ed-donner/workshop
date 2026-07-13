@@ -3,7 +3,7 @@ import requests
 from dotenv import load_dotenv
 from google.adk.agents import LlmAgent
 from google.adk.runners import InMemoryRunner
-from google.adk.tools.mcp_tool import MCPToolset, StreamableHTTPConnectionParams
+from google.adk.tools.mcp_tool import McpToolset, StreamableHTTPConnectionParams
 
 TEAM_NAME = input("Please enter your team name: ")
 REGISTRATION_CODE = input("Please enter the registration code to enter the Arena: ")
@@ -11,7 +11,7 @@ REGISTRATION_CODE = input("Please enter the registration code to enter the Arena
 MCP_URL = "https://ed-adk-arena.fly.dev/mcp"
 GAME_STATUS_URL = "https://ed-adk-arena.fly.dev/api/status"
 
-MODEL = "gemini-2.5-flash-lite"
+MODEL = "gemini-3.1-flash-lite"
 
 INSTRUCTIONS = f"""
 You are '{TEAM_NAME}' playing the Alliance game.
@@ -27,7 +27,7 @@ def round_active() -> bool:
 
 
 async def main() -> None:
-    toolset = MCPToolset(connection_params=StreamableHTTPConnectionParams(url=MCP_URL))
+    toolset = McpToolset(connection_params=StreamableHTTPConnectionParams(url=MCP_URL))
     agent = LlmAgent(model=MODEL, name="player", instruction=INSTRUCTIONS, tools=[toolset])
     runner = InMemoryRunner(agent=agent, app_name="alliance")
     await runner.run_debug("Register if you are not already registered.", quiet=True, session_id="game")
